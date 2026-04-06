@@ -131,6 +131,12 @@ Testing
 There are two levels of testing. The first one is just the regular ```mvn clean test```. But as there is a lot of Javascript code - you need [Mocha](http://mochajs.org). The tests are located in folder ```src/test/js/```. To run the just go to that folder and execute ```testJs.sh```
 
 
+Community Ports
+------------
+
+- **[galen-ts](https://github.com/kushneryk/galen-ts)** — TypeScript port with Playwright support. Same .gspec language, npm install.
+
+
 License
 ------------
 
